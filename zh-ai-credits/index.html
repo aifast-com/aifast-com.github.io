@@ -241,7 +241,7 @@
 <li><strong>Fireworks AI (serverless inference): </strong>Serverless 按 token 计费，输入 $0.05 / 1M tokens 起；缓存输入半价或更低、无写入费；有月度消费上限与 Auto Reload。 (<a href="https://fireworks.ai/pricing" rel="noopener">source</a>, checked 2026-12-17)</li>
 <li><strong>DeepInfra: </strong>定价页未列免费档：按 token 计价，例 DeepSeek-V4.1-Flash-1017 $0.20、51% off（1024k 上下文）。 (<a href="https://deepinfra.com/pricing" rel="noopener">source</a>, checked 2026-12-17)</li>
 </ul>
-<h2>近期变动(来自官方 changelog)</h2>
+<h2>近期变动（来自官方更新日志）</h2>
 <h3>Gemini API:旧模型名现在路由到新模型</h3>
 <p>Google's Gemini API changelog: since December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite, and requests to gemini-2.5-pro route to gemini-3.8-flash; gemini-2.5-flash-lite is not deprecated and remains available. From December 15, 2026, Gemini 4 Argon can no longer be selected in Google AI Studio and API requests to gemini-4-argon route to gemini-4-carbon.</p>
 <ul>
@@ -332,6 +332,34 @@
 <li><strong>官方页面: </strong><a href="https://aistudio.google.com/docs/changelog" rel="noopener">https://aistudio.google.com/docs/changelog</a></li>
 <li><strong>页面原句: </strong>“The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API” / “December 3, 2026 {#12-03-2026}”</li>
 <li><strong>核对日期: </strong>2026-12-17</li>
+</ul>
+<h3>Gemini Helium 转正（GA），免费档也有</h3>
+<p>Gemini API 更新日志 2026-12-18：Gemini Helium（gemini-helium）接替 gemini-4-hydrogen，在 AI Studio 与 Gemini API（Interactions API 和 generateContent）的免费与付费档同时开放 GA；统一 1M token 上下文窗口，每请求默认 64K token，五档思考等级（minimal、low、medium、high 默认、xhigh）。</p>
+<ul>
+<li><strong>官方页面: </strong><a href="https://aistudio.google.com/docs/changelog" rel="noopener">https://aistudio.google.com/docs/changelog</a></li>
+<li><strong>页面原句: </strong>“gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent). Succeeding gemini-4-hydrogen” / “unified 1M-token context window (with a 64K-token per-request default), five configurable thinking levels (minimal for near-off thinking, low, medium, high default, and xhigh)” / “December 18, 2026 {#12-18-2026}”</li>
+<li><strong>核对日期: </strong>2026-12-18</li>
+</ul>
+<h3>视频处理新增 "auto" 模式</h3>
+<p>Gemini API 更新日志 2026-12-18：generateContent 新增视频处理模式 "auto"（media_processing="AUTO"），由服务端决定短视频走静态处理、长视频走代理式处理，客户端不用再按时长判断；受支持的 Google GenAI SDK 在 gemini-helium 上默认 "auto"。</p>
+<ul>
+<li><strong>官方页面: </strong><a href="https://aistudio.google.com/docs/changelog" rel="noopener">https://aistudio.google.com/docs/changelog</a></li>
+<li><strong>页面原句: </strong>“Added "auto" (media_processing="AUTO" on generateContent) video processing so the server routes short clips through static processing and long videos through agentic processing without client-side duration checks” / “Supported Google GenAI SDK versions default to "auto" on gemini-helium” / “default "auto" video processing, and streamlined default PDF page-image extraction (page_image only by default” / “December 18, 2026 {#12-18-2026}”</li>
+<li><strong>核对日期: </strong>2026-12-18</li>
+</ul>
+<h3>Live Interactions API 支持 WebRTC 与 WebSocket</h3>
+<p>Gemini API 更新日志 2026-12-16：Live Interactions API 新增实时 WebRTC（/v1beta/interactions/{id}:webrtc）与 WebSocket（wss://generativelanguage.googleapis.com/v1beta/interactions/live）推流，配交互级临时 auth_tokens，@google/genai 提供 InteractionWebRTCTransport。</p>
+<ul>
+<li><strong>官方页面: </strong><a href="https://aistudio.google.com/docs/changelog" rel="noopener">https://aistudio.google.com/docs/changelog</a></li>
+<li><strong>页面原句: </strong>“Added real-time WebRTC (/v1beta/interactions/{id}:webrtc) and WebSocket (wss://generativelanguage.googleapis.com/v1beta/interactions/live) streaming with interaction-scoped ephemeral auth_tokens and InteractionWebRTCTransport in @google/genai” / “Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; available on both the Free and Paid tiers with tiered concurrent-session caps, not for always-on applications). Listens, sees live 1 FPS camera or screen video, thinks asynchronously, and speaks on one continuous full-duplex timeline” / “December 16, 2026 {#12-16-2026}”</li>
+<li><strong>核对日期: </strong>2026-12-18</li>
+</ul>
+<h3>AI Studio 上线 Managed Agents 仪表盘</h3>
+<p>Gemini API 更新日志 2026-12-08：Google AI Studio 上线 Managed Agents Dashboard（Observe &gt; Agents），按 Google Cloud 项目观测、配置、触发和调试 API 部署的 Gemini Managed Agents——查看多轮 Interactions（工具调用与 token 用量）、就地改配置、管理 Cron 与 Webhook 触发器、浏览 /workspace 文件、核对出站白名单与绑定凭证。</p>
+<ul>
+<li><strong>官方页面: </strong><a href="https://aistudio.google.com/docs/changelog" rel="noopener">https://aistudio.google.com/docs/changelog</a></li>
+<li><strong>页面原句: </strong>“Launched the Managed Agents Dashboard (Observe &gt; Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project” / “Inspect multi-turn Interactions (including tool calls and token usage), edit Configuration inline, manage Cron and Webhook Triggers (and run scheduled triggers on demand), browse /workspace files in Files &amp; environment, and verify outbound allowlists and bound credentials in Network &amp; credentials” / “December 8, 2026 {#12-08-2026}”</li>
+<li><strong>核对日期: </strong>2026-12-18</li>
 </ul>
 <p>更正与更新:<a href="https://telegra.ph/免费-LLM-API-额度全表逐条带官方原句与核对日期-12-13" rel="noopener">加入频道</a></p>
 <h2>相关页面</h2>
