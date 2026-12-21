@@ -1,0 +1,41 @@
+{
+  "names": {
+    "free-ai-credits": "41327835a564e6eb7821bde9b2f1ad19463296e514e564c2c7463f0b8a3269d1",
+    "hi-crypto-basics": "ddae26841b18daadcb54cc32c4e4cfb759b5f5586145d13d36dd245b7460c0f2",
+    "ph-crypto-basics": "5f74a528f7129deb5ff1347e6ff4a11dd99cd86df98861832666c905372c8f1e",
+    "ur-crypto-basics": "bf603468f68f36b50e120fc1d9c367db0454d2b9cc36d17714debae835f5c20d",
+    "zh-ai-credits": "56b00300f90ed71b079e71de9cdf1873defc902e001c502ac710bd13e801fda4"
+  },
+  "relays": {
+    "41327835a564e6eb7821bde9b2f1ad19463296e514e564c2c7463f0b8a3269d1": [
+      "wss://relay.damus.io",
+      "wss://nos.lol",
+      "wss://relay.primal.net",
+      "wss://nostr.mom"
+    ],
+    "56b00300f90ed71b079e71de9cdf1873defc902e001c502ac710bd13e801fda4": [
+      "wss://relay.damus.io",
+      "wss://nos.lol",
+      "wss://relay.primal.net",
+      "wss://nostr.mom"
+    ],
+    "5f74a528f7129deb5ff1347e6ff4a11dd99cd86df98861832666c905372c8f1e": [
+      "wss://relay.damus.io",
+      "wss://nos.lol",
+      "wss://relay.primal.net",
+      "wss://nostr.mom"
+    ],
+    "bf603468f68f36b50e120fc1d9c367db0454d2b9cc36d17714debae835f5c20d": [
+      "wss://relay.damus.io",
+      "wss://nos.lol",
+      "wss://relay.primal.net",
+      "wss://nostr.mom"
+    ],
+    "ddae26841b18daadcb54cc32c4e4cfb759b5f5586145d13d36dd245b7460c0f2": [
+      "wss://relay.damus.io",
+      "wss://nos.lol",
+      "wss://relay.primal.net",
+      "wss://nostr.mom"
+    ]
+  }
+}
